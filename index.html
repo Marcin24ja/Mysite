@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DB AssetNet d. o. o. | Poslovno i financijsko savjetovanje</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #fff;
+            background-color: #111;
+        }
+        section {
+            padding: 100px 10%;
+        }
+        h1, h2, h3 {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        p {
+            font-size: 1.3em;
+            line-height: 1.8em;
+        }
+        .hero {
+            position: relative;
+            background: url('https://images.unsplash.com/photo-1711991833776-ab6e01c28abf?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            z-index: 1;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.4em;
+            max-width: 800px;
+            margin: 0 auto 40px;
+        }
+        .btn {
+            background-color: #0077cc;
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #005fa3;
+        }
+        .about {
+            background-color: #1b1b1b;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .about img {
+            width: 45%;
+            border-radius: 10px;
+            margin-left: 5%;
+        }
+        .about-text {
+            width: 50%;
+        }
+        .services {
+            background-color: #141414;
+        }
+        .service-item {
+            margin-bottom: 40px;
+        }
+        .advantages {
+            background-color: #1b1b1b;
+        }
+        .advantage-item {
+            margin-bottom: 30px;
+        }
+        .process {
+            background-color: #141414;
+        }
+        .process-step {
+            margin-bottom: 30px;
+        }
+        .contact {
+            background: url('https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+            position: relative;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+        .contact::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0, 0, 0, 0.75);
+            z-index: 1;
+        }
+        .contact-content {
+            position: relative;
+            z-index: 2;
+        }
+        form {
+            display: inline-block;
+            text-align: left;
+            margin-top: 30px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+        }
+        button {
+            background-color: #0077cc;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.1em;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #005fa3;
+        }
+        @media (max-width: 900px) {
+            .about {
+                flex-direction: column;
+            }
+            .about img, .about-text {
+                width: 100%;
+                margin: 20px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>DB AssetNet d. o. o.</h1>
+            <p>Specijalizirani smo za poslovno, menadžersko i financijsko savjetovanje s fokusom na održiv rast i strateško upravljanje kapitalom. Naš cilj je pomoći tvrtkama da prepoznaju prilike, smanje rizike i povećaju učinkovitost.</p>
+            <a href="#contact" class="btn">Kontaktirajte nas</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about">
+        <div class="about-text">
+            <h2>Tko smo mi</h2>
+            <p>DB AssetNet d. o. o. je hrvatska konzultantska tvrtka koja pruža cjelovita rješenja u području poslovnog planiranja, financijske strategije i optimizacije upravljanja imovinom. Naš pristup temelji se na analizi podataka, iskustvu i razumijevanju tržišnih trendova. Kroz personalizirane savjetodavne usluge pomažemo klijentima da donose bolje odluke i ostvaruju stabilan rast. Naš tim čine stručnjaci s višegodišnjim iskustvom u financijama, menadžmentu i razvoju poslovanja.</p>
+        </div>
+        <img src="https://media.istockphoto.com/id/2184773448/photo/overhead-shot-of-business-panel-in-office-meeting-collaborating-around-large-table.webp?a=1&b=1&s=612x612&w=0&k=20&c=mwKnkbkVxRtQWvuvWK6hgOvzh8aE0PzTgD0FRTqwdW8=" alt="DB AssetNet tim">
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services">
+        <h2>Naše Usluge</h2>
+
+        <div class="service-item">
+            <h3>Financijsko Savjetovanje</h3>
+            <p>Pomažemo u izradi financijskih planova, investicijskih analiza i upravljanju likvidnošću. Naš cilj je osigurati održivu profitabilnost i stabilnost vašeg poslovanja kroz pametne financijske odluke.</p>
+        </div>
+
+        <div class="service-item">
+            <h3>Poslovna Strategija i Rast</h3>
+            <p>Kreiramo strategije koje povezuju tržišne prilike s vašim potencijalom. Savjetujemo o razvoju novih tržišta, povećanju učinkovitosti i restrukturiranju poslovnih modela.</p>
+        </div>
+
+        <div class="service-item">
+            <h3>Upravljanje Projektima i Investicijama</h3>
+            <p>Vodimo vas kroz cijeli ciklus projekta – od analize isplativosti do provedbe i praćenja rezultata. Naš pristup smanjuje rizike i povećava vrijednost vaših ulaganja.</p>
+        </div>
+    </section>
+
+    <!-- ADVANTAGES -->
+    <section class="advantages">
+        <h2>Zašto Odabrati Nas</h2>
+
+        <div class="advantage-item">
+            <h3>Individualni Pristup</h3>
+            <p>Svaki klijent ima specifične izazove – zato svako rješenje kreiramo prema vašim potrebama i ciljevima.</p>
+        </div>
+
+        <div class="advantage-item">
+            <h3>Iskustvo i Stručnost</h3>
+            <p>Naš tim čine profesionalci s više od 15 godina iskustva u financijama, menadžmentu i strateškom planiranju.</p>
+        </div>
+
+        <div class="advantage-item">
+            <h3>Rezultati i Povjerenje</h3>
+            <p>Gradimo dugoročne odnose temeljene na transparentnosti, učinkovitosti i dokazanim rezultatima.</p>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process">
+        <h2>Kako Radimo</h2>
+
+        <div class="process-step">
+            <h3>1. Analiza i Razumijevanje</h3>
+            <p>Detaljno analiziramo vaše poslovanje, tržište i financijsku strukturu kako bismo identificirali ključne točke za poboljšanje.</p>
+        </div>
+
+        <div class="process-step">
+            <h3>2. Strategijsko Planiranje</h3>
+            <p>Na temelju podataka i vaših ciljeva kreiramo plan koji usklađuje kratkoročne rezultate s dugoročnom održivošću.</p>
+        </div>
+
+        <div class="process-step">
+            <h3>3. Implementacija i Praćenje</h3>
+            <p>Pratimo provedbu strategije, analiziramo rezultate i prilagođavamo procese kako bi se ostvarili maksimalni učinci.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="contact-content">
+            <h2>Kontaktirajte nas</h2>
+            <p>Vjerujemo da svaka uspješna suradnja započinje dobrim razgovorom. Javite nam se putem e-maila i zajedno ćemo pronaći najbolja rješenja za vaše poslovne izazove.</p>
+            <p><strong>Email:</strong> <a href="mailto:office@dbassetnet.pro" style="color:#00aaff;">office@dbassetnet.pro</a></p>
+            <p><strong>Adresa:</strong> Šestinski Kraljevec 25a, 10000 Zagreb</p>
+
+            <form>
+                <input type="text" placeholder="Vaše ime" required>
+                <input type="email" placeholder="Vaš e-mail" required>
+                <textarea rows="5" placeholder="Vaša poruka" required></textarea>
+                <button type="submit">Pošalji Poruku</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+</html>
